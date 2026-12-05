@@ -1,0 +1,17 @@
+run_id: "E2-R03"
+experiment: "E2"
+created_utc: "2026-10-16T07:26:11+00:00"
+device: "cuda"
+torch: "2.11.0+cu128"
+quick: false
+window_s: 60
+train_step_s: 5
+eval_step_s: 30
+splits: "leave-one-subject-out, E1 subject list"
+embedding_dim: 256
+seeds: [0, 1, 2]
+finetune_epochs: 25
+batch: 256
+intensity_target: "per session mean of (PANAS Stressed-1)/4 and (STAI anxiety-6)/18"
+init: "E2-R02 encoder"
+objective: "CE + supcon + rank"

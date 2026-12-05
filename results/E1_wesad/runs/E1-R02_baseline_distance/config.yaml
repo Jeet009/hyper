@@ -1,0 +1,15 @@
+run_id: "E1-R02"
+experiment: "E1"
+created_utc: "2026-10-15T18:40:04+00:00"
+script: "e1_r02_baseline_distance.py"
+script_sha256: "70d26bcd2b91"
+fold_file_sha256: "aecafb7a68d4"
+python: "3.10.4"
+platform: "macOS-26.2-arm64-arm-64bit"
+feature_sets: {"physio": ["eda_mean", "eda_std", "eda_min", "eda_max", "eda_slope", "scl_mean", "scl_slope", "scr_std", "scr_n", "scr_amp_mean", "scr_amp_sum", "hr_mean", "hr_std", "sdnn", "rmssd", "pnn50", "n_beats"], "physio_acc": ["eda_mean", "eda_std", "eda_min", "eda_max", "eda_slope", "scl_mean", "scl_slope", "scr_std", "scr_n", "scr_amp_mean", "scr_amp_sum", "hr_mean", "hr_std", "sdnn", "rmssd", "pnn50", "n_beats", "acc_mean", "acc_std"]}
+memory_fraction: 0.7
+gap_s: 60
+calib_step_s: 5
+k: 5
+alpha: 0.05
+scores: ["mahalanobis (Ledoit-Wolf)", "knn mean distance"]

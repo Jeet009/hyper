@@ -1,0 +1,76 @@
+{
+ "normwear": {
+  "stress_auroc": {
+   "mean": 0.9251,
+   "sd": 0.0444,
+   "n": 15
+  },
+  "stress_acc": {
+   "mean": 0.8547,
+   "sd": 0.0499,
+   "n": 15
+  },
+  "stress_f1": {
+   "mean": 0.8057,
+   "sd": 0.0616,
+   "n": 15
+  },
+  "false_alarm_rate": {
+   "mean": 0.1551,
+   "sd": 0.1078,
+   "n": 15
+  },
+  "three_class_acc": {
+   "mean": 0.6,
+   "sd": 0.1072,
+   "n": 15
+  },
+  "three_class_f1": {
+   "mean": 0.5214,
+   "sd": 0.0895,
+   "n": 15
+  },
+  "labelfree_stress_vs_baseline": {
+   "mean": 0.645,
+   "sd": 0.1749,
+   "n": 15
+  }
+ },
+ "pulseppg": {
+  "stress_auroc": {
+   "mean": 0.931,
+   "sd": 0.075,
+   "n": 15
+  },
+  "stress_acc": {
+   "mean": 0.8731,
+   "sd": 0.0859,
+   "n": 15
+  },
+  "stress_f1": {
+   "mean": 0.8301,
+   "sd": 0.1095,
+   "n": 15
+  },
+  "false_alarm_rate": {
+   "mean": 0.1341,
+   "sd": 0.1575,
+   "n": 15
+  },
+  "three_class_acc": {
+   "mean": 0.6949,
+   "sd": 0.1074,
+   "n": 15
+  },
+  "three_class_f1": {
+   "mean": 0.6218,
+   "sd": 0.0998,
+   "n": 15
+  },
+  "labelfree_stress_vs_baseline": {
+   "mean": 0.7083,
+   "sd": 0.1826,
+   "n": 15
+  }
+ }
+}

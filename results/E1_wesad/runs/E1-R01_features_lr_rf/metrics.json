@@ -1,0 +1,282 @@
+{
+ "off_baseline/physio/lr": {
+  "macro_f1": {
+   "mean": 0.6448,
+   "sd": 0.1465
+  },
+  "acc": {
+   "mean": 0.6757,
+   "sd": 0.1213
+  },
+  "ece": {
+   "mean": 0.138,
+   "sd": 0.0623
+  },
+  "aurc": {
+   "mean": 0.22,
+   "sd": 0.1052
+  },
+  "auroc": {
+   "mean": 0.7589,
+   "sd": 0.1207
+  },
+  "false_alarm_rate": {
+   "mean": 0.3335,
+   "sd": 0.2845
+  }
+ },
+ "off_baseline/physio/rf": {
+  "macro_f1": {
+   "mean": 0.5525,
+   "sd": 0.1612
+  },
+  "acc": {
+   "mean": 0.6088,
+   "sd": 0.1204
+  },
+  "ece": {
+   "mean": 0.2277,
+   "sd": 0.1179
+  },
+  "aurc": {
+   "mean": 0.3103,
+   "sd": 0.1517
+  },
+  "auroc": {
+   "mean": 0.6461,
+   "sd": 0.2017
+  },
+  "false_alarm_rate": {
+   "mean": 0.5063,
+   "sd": 0.3651
+  }
+ },
+ "off_baseline/physio_acc/lr": {
+  "macro_f1": {
+   "mean": 0.6446,
+   "sd": 0.1439
+  },
+  "acc": {
+   "mean": 0.6717,
+   "sd": 0.1203
+  },
+  "ece": {
+   "mean": 0.1344,
+   "sd": 0.0553
+  },
+  "aurc": {
+   "mean": 0.2314,
+   "sd": 0.1166
+  },
+  "auroc": {
+   "mean": 0.7472,
+   "sd": 0.1267
+  },
+  "false_alarm_rate": {
+   "mean": 0.3139,
+   "sd": 0.2821
+  }
+ },
+ "off_baseline/physio_acc/rf": {
+  "macro_f1": {
+   "mean": 0.6293,
+   "sd": 0.182
+  },
+  "acc": {
+   "mean": 0.6762,
+   "sd": 0.1406
+  },
+  "ece": {
+   "mean": 0.1852,
+   "sd": 0.0976
+  },
+  "aurc": {
+   "mean": 0.2155,
+   "sd": 0.1318
+  },
+  "auroc": {
+   "mean": 0.744,
+   "sd": 0.1828
+  },
+  "false_alarm_rate": {
+   "mean": 0.4177,
+   "sd": 0.3648
+  }
+ },
+ "stress/physio/lr": {
+  "macro_f1": {
+   "mean": 0.8686,
+   "sd": 0.116
+  },
+  "acc": {
+   "mean": 0.8963,
+   "sd": 0.1054
+  },
+  "ece": {
+   "mean": 0.0832,
+   "sd": 0.0775
+  },
+  "aurc": {
+   "mean": 0.041,
+   "sd": 0.0712
+  },
+  "auroc": {
+   "mean": 0.9648,
+   "sd": 0.0506
+  },
+  "false_alarm_rate": {
+   "mean": 0.1321,
+   "sd": 0.1892
+  }
+ },
+ "stress/physio/rf": {
+  "macro_f1": {
+   "mean": 0.8052,
+   "sd": 0.1526
+  },
+  "acc": {
+   "mean": 0.8653,
+   "sd": 0.1084
+  },
+  "ece": {
+   "mean": 0.0914,
+   "sd": 0.0609
+  },
+  "aurc": {
+   "mean": 0.034,
+   "sd": 0.0481
+  },
+  "auroc": {
+   "mean": 0.9553,
+   "sd": 0.0771
+  },
+  "false_alarm_rate": {
+   "mean": 0.1593,
+   "sd": 0.2536
+  }
+ },
+ "stress/physio_acc/lr": {
+  "macro_f1": {
+   "mean": 0.8611,
+   "sd": 0.1138
+  },
+  "acc": {
+   "mean": 0.8897,
+   "sd": 0.1035
+  },
+  "ece": {
+   "mean": 0.0857,
+   "sd": 0.0787
+  },
+  "aurc": {
+   "mean": 0.0443,
+   "sd": 0.0724
+  },
+  "auroc": {
+   "mean": 0.963,
+   "sd": 0.0569
+  },
+  "false_alarm_rate": {
+   "mean": 0.1356,
+   "sd": 0.1844
+  }
+ },
+ "stress/physio_acc/rf": {
+  "macro_f1": {
+   "mean": 0.799,
+   "sd": 0.1536
+  },
+  "acc": {
+   "mean": 0.8628,
+   "sd": 0.1097
+  },
+  "ece": {
+   "mean": 0.0942,
+   "sd": 0.0563
+  },
+  "aurc": {
+   "mean": 0.0345,
+   "sd": 0.0473
+  },
+  "auroc": {
+   "mean": 0.9564,
+   "sd": 0.0757
+  },
+  "false_alarm_rate": {
+   "mean": 0.1526,
+   "sd": 0.2485
+  }
+ },
+ "three_class/physio/lr": {
+  "macro_f1": {
+   "mean": 0.5529,
+   "sd": 0.1111
+  },
+  "acc": {
+   "mean": 0.5978,
+   "sd": 0.1215
+  },
+  "ece": {
+   "mean": 0.1993,
+   "sd": 0.0943
+  },
+  "aurc": {
+   "mean": 0.2744,
+   "sd": 0.1507
+  }
+ },
+ "three_class/physio/rf": {
+  "macro_f1": {
+   "mean": 0.4924,
+   "sd": 0.1609
+  },
+  "acc": {
+   "mean": 0.6334,
+   "sd": 0.1775
+  },
+  "ece": {
+   "mean": 0.2141,
+   "sd": 0.1079
+  },
+  "aurc": {
+   "mean": 0.2153,
+   "sd": 0.1358
+  }
+ },
+ "three_class/physio_acc/lr": {
+  "macro_f1": {
+   "mean": 0.5898,
+   "sd": 0.1261
+  },
+  "acc": {
+   "mean": 0.6446,
+   "sd": 0.1269
+  },
+  "ece": {
+   "mean": 0.199,
+   "sd": 0.0848
+  },
+  "aurc": {
+   "mean": 0.2333,
+   "sd": 0.1535
+  }
+ },
+ "three_class/physio_acc/rf": {
+  "macro_f1": {
+   "mean": 0.5425,
+   "sd": 0.1719
+  },
+  "acc": {
+   "mean": 0.6828,
+   "sd": 0.1606
+  },
+  "ece": {
+   "mean": 0.1908,
+   "sd": 0.0809
+  },
+  "aurc": {
+   "mean": 0.2023,
+   "sd": 0.1304
+  }
+ }
+}

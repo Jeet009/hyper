@@ -1,0 +1,15 @@
+run_id: "E1-R04"
+experiment: "E1"
+created_utc: "2026-10-15T19:00:38+00:00"
+script: "e1_r04_memory_knn.py"
+script_sha256: "7e6dabc22e15"
+fold_file_sha256: "aecafb7a68d4"
+python: "3.10.4"
+platform: "macOS-26.2-arm64-arm-64bit"
+memory_lengths_min: [1, 2, 5, 10, "full"]
+memory_fraction_full: 0.7
+gap_s: 60
+k: 5
+alpha: 0.05
+spaces: ["papagei", "moment", "both", "handcrafted"]
+window_step_s: 5

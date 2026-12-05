@@ -1,0 +1,288 @@
+{
+ "off_baseline/both/linear_probe": {
+  "macro_f1": {
+   "mean": 0.6622,
+   "sd": 0.0837
+  },
+  "acc": {
+   "mean": 0.6812,
+   "sd": 0.0719
+  },
+  "ece": {
+   "mean": 0.224,
+   "sd": 0.0539
+  },
+  "aurc": {
+   "mean": 0.2331,
+   "sd": 0.0805
+  },
+  "auroc": {
+   "mean": 0.7371,
+   "sd": 0.0866
+  },
+  "false_alarm_rate": {
+   "mean": 0.383,
+   "sd": 0.2009
+  }
+ },
+ "off_baseline/handcrafted/linear_probe": {
+  "macro_f1": {
+   "mean": 0.6284,
+   "sd": 0.1493
+  },
+  "acc": {
+   "mean": 0.6603,
+   "sd": 0.1242
+  },
+  "ece": {
+   "mean": 0.1298,
+   "sd": 0.0606
+  },
+  "aurc": {
+   "mean": 0.2433,
+   "sd": 0.1197
+  },
+  "auroc": {
+   "mean": 0.7396,
+   "sd": 0.1318
+  },
+  "false_alarm_rate": {
+   "mean": 0.3325,
+   "sd": 0.2921
+  }
+ },
+ "off_baseline/moment_level/linear_probe": {
+  "macro_f1": {
+   "mean": 0.639,
+   "sd": 0.0775
+  },
+  "acc": {
+   "mean": 0.653,
+   "sd": 0.0759
+  },
+  "ece": {
+   "mean": 0.1812,
+   "sd": 0.0541
+  },
+  "aurc": {
+   "mean": 0.2471,
+   "sd": 0.1047
+  },
+  "auroc": {
+   "mean": 0.7148,
+   "sd": 0.0902
+  },
+  "false_alarm_rate": {
+   "mean": 0.4052,
+   "sd": 0.1549
+  }
+ },
+ "off_baseline/papagei/linear_probe": {
+  "macro_f1": {
+   "mean": 0.626,
+   "sd": 0.0984
+  },
+  "acc": {
+   "mean": 0.6392,
+   "sd": 0.0841
+  },
+  "ece": {
+   "mean": 0.1964,
+   "sd": 0.0789
+  },
+  "aurc": {
+   "mean": 0.3377,
+   "sd": 0.1337
+  },
+  "auroc": {
+   "mean": 0.6483,
+   "sd": 0.1356
+  },
+  "false_alarm_rate": {
+   "mean": 0.3989,
+   "sd": 0.1896
+  }
+ },
+ "stress/both/linear_probe": {
+  "macro_f1": {
+   "mean": 0.871,
+   "sd": 0.1033
+  },
+  "acc": {
+   "mean": 0.9109,
+   "sd": 0.0695
+  },
+  "ece": {
+   "mean": 0.0798,
+   "sd": 0.0603
+  },
+  "aurc": {
+   "mean": 0.0302,
+   "sd": 0.0376
+  },
+  "auroc": {
+   "mean": 0.9523,
+   "sd": 0.0655
+  },
+  "false_alarm_rate": {
+   "mean": 0.084,
+   "sd": 0.1038
+  }
+ },
+ "stress/handcrafted/linear_probe": {
+  "macro_f1": {
+   "mean": 0.8656,
+   "sd": 0.1132
+  },
+  "acc": {
+   "mean": 0.894,
+   "sd": 0.105
+  },
+  "ece": {
+   "mean": 0.0821,
+   "sd": 0.0707
+  },
+  "aurc": {
+   "mean": 0.0418,
+   "sd": 0.0731
+  },
+  "auroc": {
+   "mean": 0.9679,
+   "sd": 0.0444
+  },
+  "false_alarm_rate": {
+   "mean": 0.1409,
+   "sd": 0.1979
+  }
+ },
+ "stress/moment_level/linear_probe": {
+  "macro_f1": {
+   "mean": 0.8054,
+   "sd": 0.1504
+  },
+  "acc": {
+   "mean": 0.872,
+   "sd": 0.0776
+  },
+  "ece": {
+   "mean": 0.0983,
+   "sd": 0.0653
+  },
+  "aurc": {
+   "mean": 0.0634,
+   "sd": 0.0746
+  },
+  "auroc": {
+   "mean": 0.909,
+   "sd": 0.1084
+  },
+  "false_alarm_rate": {
+   "mean": 0.1043,
+   "sd": 0.067
+  }
+ },
+ "stress/papagei/linear_probe": {
+  "macro_f1": {
+   "mean": 0.8076,
+   "sd": 0.088
+  },
+  "acc": {
+   "mean": 0.8617,
+   "sd": 0.0681
+  },
+  "ece": {
+   "mean": 0.0977,
+   "sd": 0.0497
+  },
+  "aurc": {
+   "mean": 0.0398,
+   "sd": 0.0308
+  },
+  "auroc": {
+   "mean": 0.9259,
+   "sd": 0.0525
+  },
+  "false_alarm_rate": {
+   "mean": 0.1542,
+   "sd": 0.1469
+  }
+ },
+ "three_class/both/linear_probe": {
+  "macro_f1": {
+   "mean": 0.6283,
+   "sd": 0.0721
+  },
+  "acc": {
+   "mean": 0.7017,
+   "sd": 0.0738
+  },
+  "ece": {
+   "mean": 0.2228,
+   "sd": 0.0647
+  },
+  "aurc": {
+   "mean": 0.1972,
+   "sd": 0.0867
+  }
+ },
+ "three_class/handcrafted/linear_probe": {
+  "macro_f1": {
+   "mean": 0.5391,
+   "sd": 0.1236
+  },
+  "acc": {
+   "mean": 0.5871,
+   "sd": 0.132
+  },
+  "ece": {
+   "mean": 0.2132,
+   "sd": 0.0906
+  },
+  "aurc": {
+   "mean": 0.2835,
+   "sd": 0.1496
+  }
+ },
+ "three_class/moment_level/linear_probe": {
+  "macro_f1": {
+   "mean": 0.574,
+   "sd": 0.1011
+  },
+  "acc": {
+   "mean": 0.6528,
+   "sd": 0.0868
+  },
+  "ece": {
+   "mean": 0.2379,
+   "sd": 0.0871
+  },
+  "aurc": {
+   "mean": 0.2353,
+   "sd": 0.1065
+  }
+ },
+ "three_class/papagei/linear_probe": {
+  "macro_f1": {
+   "mean": 0.5105,
+   "sd": 0.1349
+  },
+  "acc": {
+   "mean": 0.5625,
+   "sd": 0.1369
+  },
+  "ece": {
+   "mean": 0.2782,
+   "sd": 0.1225
+  },
+  "aurc": {
+   "mean": 0.3385,
+   "sd": 0.1483
+  }
+ },
+ "subject_id_probe_acc": {
+  "papagei": 0.2069,
+  "moment_level": 0.3326,
+  "both": 0.3385,
+  "handcrafted": 0.3032
+ }
+}

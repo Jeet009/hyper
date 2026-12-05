@@ -1,0 +1,120 @@
+{
+ "run": "E7-R08",
+ "finished": "2026-11-12T16:48:26.063639+00:00",
+ "device": "mps",
+ "minutes": 131.8,
+ "params": 564224,
+ "pretraining": {
+  "S2": {
+   "epochs": 60,
+   "final_loss": 4.30305685535554,
+   "n_windows": 15998
+  },
+  "S3": {
+   "epochs": 60,
+   "final_loss": 4.260403410080941,
+   "n_windows": 15915
+  },
+  "S4": {
+   "epochs": 60,
+   "final_loss": 4.242701815020654,
+   "n_windows": 15929
+  },
+  "S5": {
+   "epochs": 60,
+   "final_loss": 4.2478530791498,
+   "n_windows": 15962
+  },
+  "S6": {
+   "epochs": 60,
+   "final_loss": 4.262266858679349,
+   "n_windows": 15799
+  },
+  "S7": {
+   "epochs": 60,
+   "final_loss": 4.2142871712881425,
+   "n_windows": 16166
+  },
+  "S8": {
+   "epochs": 60,
+   "final_loss": 4.248316380285448,
+   "n_windows": 16120
+  },
+  "S9": {
+   "epochs": 60,
+   "final_loss": 4.231907140640986,
+   "n_windows": 16169
+  },
+  "S10": {
+   "epochs": 60,
+   "final_loss": 4.237751683881206,
+   "n_windows": 16114
+  },
+  "S11": {
+   "epochs": 60,
+   "final_loss": 4.211270983256991,
+   "n_windows": 16167
+  },
+  "S13": {
+   "epochs": 60,
+   "final_loss": 4.196153410019413,
+   "n_windows": 16106
+  },
+  "S14": {
+   "epochs": 60,
+   "final_loss": 4.20965959179786,
+   "n_windows": 16104
+  },
+  "S15": {
+   "epochs": 60,
+   "final_loss": 4.189441597650921,
+   "n_windows": 16163
+  },
+  "S16": {
+   "epochs": 60,
+   "final_loss": 4.205874177717393,
+   "n_windows": 16087
+  },
+  "S17": {
+   "epochs": 60,
+   "final_loss": 4.271736368056266,
+   "n_windows": 16029
+  }
+ },
+ "summary": [
+  {
+   "model": "matton_ft",
+   "stress_auroc_mean": 0.9446,
+   "stress_auroc_std": 0.0875,
+   "stress_acc_mean": 0.8989,
+   "stress_acc_std": 0.0985,
+   "stress_f1_mean": 0.8537,
+   "stress_f1_std": 0.1605,
+   "false_alarm_rate_mean": 0.1096,
+   "false_alarm_rate_std": 0.1558,
+   "three_class_acc_mean": 0.5957,
+   "three_class_acc_std": 0.2009,
+   "three_class_f1_mean": 0.5174,
+   "three_class_f1_std": 0.1953,
+   "labelfree_stress_vs_baseline_mean": 0.9826,
+   "labelfree_stress_vs_baseline_std": 0.0345
+  },
+  {
+   "model": "matton_ssl",
+   "stress_auroc_mean": 0.9212,
+   "stress_auroc_std": 0.1596,
+   "stress_acc_mean": 0.8641,
+   "stress_acc_std": 0.1094,
+   "stress_f1_mean": 0.8139,
+   "stress_f1_std": 0.1578,
+   "false_alarm_rate_mean": 0.1555,
+   "false_alarm_rate_std": 0.2026,
+   "three_class_acc_mean": 0.5689,
+   "three_class_acc_std": 0.2008,
+   "three_class_f1_mean": 0.4892,
+   "three_class_f1_std": 0.1841,
+   "labelfree_stress_vs_baseline_mean": 0.9699,
+   "labelfree_stress_vs_baseline_std": 0.063
+  }
+ ]
+}

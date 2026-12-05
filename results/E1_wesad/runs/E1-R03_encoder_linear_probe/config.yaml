@@ -1,0 +1,13 @@
+run_id: "E1-R03"
+experiment: "E1"
+created_utc: "2026-10-16T05:27:01+00:00"
+script: "e1_r03_encoder_probe.py"
+script_sha256: "1a0490fd386f"
+fold_file_sha256: "aecafb7a68d4"
+python: "3.10.4"
+platform: "macOS-26.2-arm64-arm-64bit"
+feature_sets: ["papagei", "moment_level", "both", "handcrafted"]
+probe: "standardise + logistic regression C=0.1, balanced"
+train_windows: "5 s step (encoder runs; R01 used 0.25 s)"
+test_windows: "eval (30 s step)"
+encoders: {"bvp": "PaPaGei-S papagei_s.pt (Zenodo 13983110)", "eda": "AutonLab/MOMENT-1-large"}

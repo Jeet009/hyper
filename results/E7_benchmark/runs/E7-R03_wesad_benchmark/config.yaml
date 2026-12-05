@@ -1,0 +1,9 @@
+run_id: "E7-R03"
+experiment: "E7"
+created_utc: "2026-10-16T10:59:59+00:00"
+window_s: 60
+step_s: 30
+probe: "standardise + logistic regression C=0.1 balanced"
+model_status: {"pulseppg": "ok, dim 512, 5.3 min", "normwear": "ok, dim 2304, 4.1 min"}
+n_windows: {"EXERCISE": 5202, "WESAD": 1349}
+device: "cuda"

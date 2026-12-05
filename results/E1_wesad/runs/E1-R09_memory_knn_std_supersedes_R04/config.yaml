@@ -1,0 +1,16 @@
+run_id: "E1-R09"
+experiment: "E1"
+created_utc: "2026-10-15T19:19:27+00:00"
+script: "e1_r09_memory_knn_std.py"
+script_sha256: "27831ccbc2a0"
+fold_file_sha256: "aecafb7a68d4"
+python: "3.10.4"
+platform: "macOS-26.2-arm64-arm-64bit"
+supersedes: "E1-R04"
+change: "embedding dims z-scored with other subjects' mean/SD instead of L2-normalised"
+memory_lengths_min: [1, 2, 5, 10, "full"]
+gap_s: 60
+k: 5
+alpha: 0.05
+spaces: ["papagei", "moment", "both", "handcrafted"]
+window_step_s: 5

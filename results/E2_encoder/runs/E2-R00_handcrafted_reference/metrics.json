@@ -1,0 +1,132 @@
+{
+ "off_baseline": {
+  "macro_f1": {
+   "mean": 0.6284,
+   "sd": 0.1493
+  },
+  "acc": {
+   "mean": 0.6603,
+   "sd": 0.1242
+  },
+  "ece": {
+   "mean": 0.1299,
+   "sd": 0.0606
+  },
+  "aurc": {
+   "mean": 0.2431,
+   "sd": 0.1197
+  },
+  "auroc": {
+   "mean": 0.7399,
+   "sd": 0.1318
+  },
+  "false_alarm_rate": {
+   "mean": 0.3325,
+   "sd": 0.2921
+  },
+  "knn_auroc_off_baseline": {
+   "mean": 0.8732,
+   "sd": 0.1325
+  },
+  "knn_auroc_stress_vs_baseline": {
+   "mean": 0.9909,
+   "sd": 0.0207
+  },
+  "knn_auroc_stress_vs_other_departures": {
+   "mean": 0.8958,
+   "sd": 0.1727
+  },
+  "intensity_rho_knn": {
+   "mean": 0.3274,
+   "sd": 0.2743
+  },
+  "intensity_rho_probe": {
+   "mean": 0.5893,
+   "sd": 0.3668
+  }
+ },
+ "stress": {
+  "macro_f1": {
+   "mean": 0.8656,
+   "sd": 0.1132
+  },
+  "acc": {
+   "mean": 0.894,
+   "sd": 0.105
+  },
+  "ece": {
+   "mean": 0.0812,
+   "sd": 0.0707
+  },
+  "aurc": {
+   "mean": 0.0419,
+   "sd": 0.0731
+  },
+  "auroc": {
+   "mean": 0.9675,
+   "sd": 0.0446
+  },
+  "false_alarm_rate": {
+   "mean": 0.1409,
+   "sd": 0.1979
+  },
+  "knn_auroc_off_baseline": {
+   "mean": 0.8732,
+   "sd": 0.1325
+  },
+  "knn_auroc_stress_vs_baseline": {
+   "mean": 0.9909,
+   "sd": 0.0207
+  },
+  "knn_auroc_stress_vs_other_departures": {
+   "mean": 0.8958,
+   "sd": 0.1727
+  },
+  "intensity_rho_knn": {
+   "mean": 0.3274,
+   "sd": 0.2743
+  },
+  "intensity_rho_probe": {
+   "mean": 0.5893,
+   "sd": 0.3668
+  }
+ },
+ "three_class": {
+  "macro_f1": {
+   "mean": 0.5383,
+   "sd": 0.123
+  },
+  "acc": {
+   "mean": 0.5862,
+   "sd": 0.1321
+  },
+  "ece": {
+   "mean": 0.2122,
+   "sd": 0.0909
+  },
+  "aurc": {
+   "mean": 0.2833,
+   "sd": 0.149
+  },
+  "knn_auroc_off_baseline": {
+   "mean": 0.8732,
+   "sd": 0.1325
+  },
+  "knn_auroc_stress_vs_baseline": {
+   "mean": 0.9909,
+   "sd": 0.0207
+  },
+  "knn_auroc_stress_vs_other_departures": {
+   "mean": 0.8958,
+   "sd": 0.1727
+  },
+  "intensity_rho_knn": {
+   "mean": 0.3274,
+   "sd": 0.2743
+  },
+  "intensity_rho_probe": {
+   "mean": 0.5893,
+   "sd": 0.3668
+  }
+ }
+}

@@ -1,0 +1,17 @@
+run_id: "E1-R01"
+experiment: "E1"
+created_utc: "2026-10-16T05:05:20+00:00"
+script: "e1_r01_features_clf.py"
+script_sha256: "331e807ff5d1"
+fold_file_sha256: "aecafb7a68d4"
+python: "3.10.4"
+platform: "macOS-26.2-arm64-arm-64bit"
+feature_sets: {"physio": ["eda_mean", "eda_std", "eda_min", "eda_max", "eda_slope", "scl_mean", "scl_slope", "scr_std", "scr_n", "scr_amp_mean", "scr_amp_sum", "hr_mean", "hr_std", "sdnn", "rmssd", "pnn50", "n_beats"], "physio_acc": ["eda_mean", "eda_std", "eda_min", "eda_max", "eda_slope", "scl_mean", "scl_slope", "scr_std", "scr_n", "scr_amp_mean", "scr_amp_sum", "hr_mean", "hr_std", "sdnn", "rmssd", "pnn50", "n_beats", "acc_mean", "acc_std"]}
+models: ["lr", "rf"]
+seeds: [0, 1, 2]
+tasks: ["off_baseline", "stress", "three_class"]
+train_windows: "all 0.25 s-step windows of training subjects"
+test_windows: "eval (30 s step)"
+rf: "200 trees, min_samples_leaf=20, max_samples=20000, class_weight=balanced"
+lr: "class_weight=balanced, standardised"
+note: "lr is deterministic: seed 0 only"

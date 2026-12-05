@@ -1,0 +1,168 @@
+{
+ "off_baseline": {
+  "macro_f1": {
+   "mean": 0.6648,
+   "sd": 0.1247
+  },
+  "acc": {
+   "mean": 0.6845,
+   "sd": 0.1106
+  },
+  "ece": {
+   "mean": 0.2835,
+   "sd": 0.107
+  },
+  "aurc": {
+   "mean": 0.1791,
+   "sd": 0.1422
+  },
+  "auroc": {
+   "mean": 0.8119,
+   "sd": 0.1554
+  },
+  "false_alarm_rate": {
+   "mean": 0.2967,
+   "sd": 0.2754
+  },
+  "knn_auroc_off_baseline": {
+   "mean": 0.8909,
+   "sd": 0.2293
+  },
+  "knn_auroc_stress_vs_baseline": {
+   "mean": 0.9503,
+   "sd": 0.186
+  },
+  "knn_auroc_stress_vs_other_departures": {
+   "mean": 0.7705,
+   "sd": 0.2314
+  },
+  "intensity_rho_knn": {
+   "mean": 0.2743,
+   "sd": 0.3174
+  },
+  "intensity_rho_probe": {
+   "mean": 0.54,
+   "sd": 0.2348
+  },
+  "intensity_rho_head": {
+   "mean": 0.4287,
+   "sd": 0.3497
+  },
+  "head_stress_auroc": {
+   "mean": 0.9501,
+   "sd": 0.1233
+  },
+  "head_stress_ece": {
+   "mean": 0.0965,
+   "sd": 0.0766
+  }
+ },
+ "stress": {
+  "macro_f1": {
+   "mean": 0.8447,
+   "sd": 0.1292
+  },
+  "acc": {
+   "mean": 0.9084,
+   "sd": 0.0762
+  },
+  "ece": {
+   "mean": 0.0793,
+   "sd": 0.0693
+  },
+  "aurc": {
+   "mean": 0.0183,
+   "sd": 0.0283
+  },
+  "auroc": {
+   "mean": 0.9869,
+   "sd": 0.0253
+  },
+  "false_alarm_rate": {
+   "mean": 0.0394,
+   "sd": 0.0675
+  },
+  "knn_auroc_off_baseline": {
+   "mean": 0.8909,
+   "sd": 0.2293
+  },
+  "knn_auroc_stress_vs_baseline": {
+   "mean": 0.9503,
+   "sd": 0.186
+  },
+  "knn_auroc_stress_vs_other_departures": {
+   "mean": 0.7705,
+   "sd": 0.2314
+  },
+  "intensity_rho_knn": {
+   "mean": 0.2743,
+   "sd": 0.3174
+  },
+  "intensity_rho_probe": {
+   "mean": 0.54,
+   "sd": 0.2348
+  },
+  "intensity_rho_head": {
+   "mean": 0.4287,
+   "sd": 0.3497
+  },
+  "head_stress_auroc": {
+   "mean": 0.9501,
+   "sd": 0.1233
+  },
+  "head_stress_ece": {
+   "mean": 0.0965,
+   "sd": 0.0766
+  }
+ },
+ "three_class": {
+  "macro_f1": {
+   "mean": 0.5289,
+   "sd": 0.1486
+  },
+  "acc": {
+   "mean": 0.6794,
+   "sd": 0.1461
+  },
+  "ece": {
+   "mean": 0.2745,
+   "sd": 0.1253
+  },
+  "aurc": {
+   "mean": 0.2103,
+   "sd": 0.1496
+  },
+  "knn_auroc_off_baseline": {
+   "mean": 0.8909,
+   "sd": 0.2293
+  },
+  "knn_auroc_stress_vs_baseline": {
+   "mean": 0.9503,
+   "sd": 0.186
+  },
+  "knn_auroc_stress_vs_other_departures": {
+   "mean": 0.7705,
+   "sd": 0.2314
+  },
+  "intensity_rho_knn": {
+   "mean": 0.2743,
+   "sd": 0.3174
+  },
+  "intensity_rho_probe": {
+   "mean": 0.54,
+   "sd": 0.2348
+  },
+  "intensity_rho_head": {
+   "mean": 0.4287,
+   "sd": 0.3497
+  },
+  "head_stress_auroc": {
+   "mean": 0.9501,
+   "sd": 0.1233
+  },
+  "head_stress_ece": {
+   "mean": 0.0965,
+   "sd": 0.0766
+  }
+ }
+}

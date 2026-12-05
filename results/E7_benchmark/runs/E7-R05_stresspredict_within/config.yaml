@@ -1,0 +1,9 @@
+run_id: "E7-R05"
+experiment: "E7"
+created_utc: "2026-10-17T13:13:51+00:00"
+window_s: 60
+step_s: 30
+probe: "standardise + logistic regression C=0.1 balanced"
+hyper_ft: "one encoder fine-tuned on all 15 WESAD people, seed 0"
+model_status: {"handcrafted": "ok, dim 17, 0.0 min", "hyper_ssl": "ok, dim 256, 0.7 min", "hyper_ft": "ok, dim 256, 1.4 min", "mantis": "ok, dim 768, 1.2 min", "papagei": "ok, dim 512, 1.7 min", "pulseppg": "ok, dim 512, 3.3 min"}
+n_windows: {"EXAM": 4742, "SP": 2788, "WESAD": 1349}

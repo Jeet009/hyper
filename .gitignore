@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+hf_release/
+*.pt
+*.safetensors
+*.npz
+*.pkl
+.DS_Store

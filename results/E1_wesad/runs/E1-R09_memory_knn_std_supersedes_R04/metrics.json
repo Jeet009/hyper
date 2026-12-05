@@ -1,0 +1,442 @@
+{
+ "both/1": {
+  "auroc_off_baseline": {
+   "mean": 0.615,
+   "sd": 0.1459
+  },
+  "auroc_stress_vs_baseline": {
+   "mean": 0.5694,
+   "sd": 0.2213
+  },
+  "auroc_stress_vs_other_departures": {
+   "mean": 0.4508,
+   "sd": 0.236
+  },
+  "false_alarm_rate": {
+   "mean": 0.1104,
+   "sd": 0.0737
+  },
+  "detect_rate_stress": {
+   "mean": 0.2188,
+   "sd": 0.2569
+  }
+ },
+ "both/10": {
+  "auroc_off_baseline": {
+   "mean": 0.543,
+   "sd": 0.1814
+  },
+  "auroc_stress_vs_baseline": {
+   "mean": 0.7329,
+   "sd": 0.1773
+  },
+  "auroc_stress_vs_other_departures": {
+   "mean": 0.7786,
+   "sd": 0.1585
+  },
+  "false_alarm_rate": {
+   "mean": 0.1192,
+   "sd": 0.1016
+  },
+  "detect_rate_stress": {
+   "mean": 0.3224,
+   "sd": 0.2617
+  }
+ },
+ "both/2": {
+  "auroc_off_baseline": {
+   "mean": 0.5656,
+   "sd": 0.1915
+  },
+  "auroc_stress_vs_baseline": {
+   "mean": 0.6128,
+   "sd": 0.2258
+  },
+  "auroc_stress_vs_other_departures": {
+   "mean": 0.5827,
+   "sd": 0.2138
+  },
+  "false_alarm_rate": {
+   "mean": 0.12,
+   "sd": 0.1071
+  },
+  "detect_rate_stress": {
+   "mean": 0.2438,
+   "sd": 0.2669
+  }
+ },
+ "both/5": {
+  "auroc_off_baseline": {
+   "mean": 0.5527,
+   "sd": 0.1768
+  },
+  "auroc_stress_vs_baseline": {
+   "mean": 0.713,
+   "sd": 0.1818
+  },
+  "auroc_stress_vs_other_departures": {
+   "mean": 0.7345,
+   "sd": 0.1796
+  },
+  "false_alarm_rate": {
+   "mean": 0.1275,
+   "sd": 0.094
+  },
+  "detect_rate_stress": {
+   "mean": 0.304,
+   "sd": 0.2626
+  }
+ },
+ "both/full": {
+  "auroc_off_baseline": {
+   "mean": 0.5372,
+   "sd": 0.1952
+  },
+  "auroc_stress_vs_baseline": {
+   "mean": 0.7272,
+   "sd": 0.1729
+  },
+  "auroc_stress_vs_other_departures": {
+   "mean": 0.7871,
+   "sd": 0.1622
+  },
+  "false_alarm_rate": {
+   "mean": 0.1191,
+   "sd": 0.1108
+  },
+  "detect_rate_stress": {
+   "mean": 0.2978,
+   "sd": 0.2705
+  }
+ },
+ "handcrafted/1": {
+  "auroc_off_baseline": {
+   "mean": 0.7305,
+   "sd": 0.1398
+  },
+  "auroc_stress_vs_baseline": {
+   "mean": 0.7195,
+   "sd": 0.2611
+  },
+  "auroc_stress_vs_other_departures": {
+   "mean": 0.5058,
+   "sd": 0.3508
+  },
+  "false_alarm_rate": {
+   "mean": 0.2223,
+   "sd": 0.14
+  },
+  "detect_rate_stress": {
+   "mean": 0.501,
+   "sd": 0.3448
+  }
+ },
+ "handcrafted/10": {
+  "auroc_off_baseline": {
+   "mean": 0.8618,
+   "sd": 0.1474
+  },
+  "auroc_stress_vs_baseline": {
+   "mean": 0.9862,
+   "sd": 0.0483
+  },
+  "auroc_stress_vs_other_departures": {
+   "mean": 0.9562,
+   "sd": 0.0816
+  },
+  "false_alarm_rate": {
+   "mean": 0.2251,
+   "sd": 0.1211
+  },
+  "detect_rate_stress": {
+   "mean": 0.9541,
+   "sd": 0.1121
+  }
+ },
+ "handcrafted/2": {
+  "auroc_off_baseline": {
+   "mean": 0.6254,
+   "sd": 0.2952
+  },
+  "auroc_stress_vs_baseline": {
+   "mean": 0.8032,
+   "sd": 0.307
+  },
+  "auroc_stress_vs_other_departures": {
+   "mean": 0.7939,
+   "sd": 0.3269
+  },
+  "false_alarm_rate": {
+   "mean": 0.2896,
+   "sd": 0.1248
+  },
+  "detect_rate_stress": {
+   "mean": 0.7653,
+   "sd": 0.3548
+  }
+ },
+ "handcrafted/5": {
+  "auroc_off_baseline": {
+   "mean": 0.7777,
+   "sd": 0.2291
+  },
+  "auroc_stress_vs_baseline": {
+   "mean": 0.9479,
+   "sd": 0.138
+  },
+  "auroc_stress_vs_other_departures": {
+   "mean": 0.9419,
+   "sd": 0.1368
+  },
+  "false_alarm_rate": {
+   "mean": 0.2436,
+   "sd": 0.1226
+  },
+  "detect_rate_stress": {
+   "mean": 0.9318,
+   "sd": 0.1807
+  }
+ },
+ "handcrafted/full": {
+  "auroc_off_baseline": {
+   "mean": 0.903,
+   "sd": 0.1284
+  },
+  "auroc_stress_vs_baseline": {
+   "mean": 0.9977,
+   "sd": 0.0061
+  },
+  "auroc_stress_vs_other_departures": {
+   "mean": 0.968,
+   "sd": 0.0519
+  },
+  "false_alarm_rate": {
+   "mean": 0.1955,
+   "sd": 0.1243
+  },
+  "detect_rate_stress": {
+   "mean": 0.9656,
+   "sd": 0.0933
+  }
+ },
+ "moment/1": {
+  "auroc_off_baseline": {
+   "mean": 0.5278,
+   "sd": 0.1741
+  },
+  "auroc_stress_vs_baseline": {
+   "mean": 0.454,
+   "sd": 0.2366
+  },
+  "auroc_stress_vs_other_departures": {
+   "mean": 0.3934,
+   "sd": 0.2847
+  },
+  "false_alarm_rate": {
+   "mean": 0.1367,
+   "sd": 0.1138
+  },
+  "detect_rate_stress": {
+   "mean": 0.0948,
+   "sd": 0.1505
+  }
+ },
+ "moment/10": {
+  "auroc_off_baseline": {
+   "mean": 0.5181,
+   "sd": 0.2044
+  },
+  "auroc_stress_vs_baseline": {
+   "mean": 0.6099,
+   "sd": 0.2204
+  },
+  "auroc_stress_vs_other_departures": {
+   "mean": 0.6264,
+   "sd": 0.2659
+  },
+  "false_alarm_rate": {
+   "mean": 0.1022,
+   "sd": 0.0848
+  },
+  "detect_rate_stress": {
+   "mean": 0.1711,
+   "sd": 0.1947
+  }
+ },
+ "moment/2": {
+  "auroc_off_baseline": {
+   "mean": 0.5085,
+   "sd": 0.1797
+  },
+  "auroc_stress_vs_baseline": {
+   "mean": 0.4735,
+   "sd": 0.2023
+  },
+  "auroc_stress_vs_other_departures": {
+   "mean": 0.4626,
+   "sd": 0.2737
+  },
+  "false_alarm_rate": {
+   "mean": 0.155,
+   "sd": 0.1127
+  },
+  "detect_rate_stress": {
+   "mean": 0.1103,
+   "sd": 0.1554
+  }
+ },
+ "moment/5": {
+  "auroc_off_baseline": {
+   "mean": 0.4936,
+   "sd": 0.1933
+  },
+  "auroc_stress_vs_baseline": {
+   "mean": 0.5689,
+   "sd": 0.2174
+  },
+  "auroc_stress_vs_other_departures": {
+   "mean": 0.6109,
+   "sd": 0.278
+  },
+  "false_alarm_rate": {
+   "mean": 0.1178,
+   "sd": 0.0996
+  },
+  "detect_rate_stress": {
+   "mean": 0.1463,
+   "sd": 0.1922
+  }
+ },
+ "moment/full": {
+  "auroc_off_baseline": {
+   "mean": 0.5211,
+   "sd": 0.1998
+  },
+  "auroc_stress_vs_baseline": {
+   "mean": 0.6156,
+   "sd": 0.2142
+  },
+  "auroc_stress_vs_other_departures": {
+   "mean": 0.6299,
+   "sd": 0.2723
+  },
+  "false_alarm_rate": {
+   "mean": 0.1094,
+   "sd": 0.0807
+  },
+  "detect_rate_stress": {
+   "mean": 0.1909,
+   "sd": 0.2018
+  }
+ },
+ "papagei/1": {
+  "auroc_off_baseline": {
+   "mean": 0.6017,
+   "sd": 0.098
+  },
+  "auroc_stress_vs_baseline": {
+   "mean": 0.6458,
+   "sd": 0.2034
+  },
+  "auroc_stress_vs_other_departures": {
+   "mean": 0.5748,
+   "sd": 0.3013
+  },
+  "false_alarm_rate": {
+   "mean": 0.1065,
+   "sd": 0.0696
+  },
+  "detect_rate_stress": {
+   "mean": 0.2894,
+   "sd": 0.2806
+  }
+ },
+ "papagei/10": {
+  "auroc_off_baseline": {
+   "mean": 0.5441,
+   "sd": 0.1585
+  },
+  "auroc_stress_vs_baseline": {
+   "mean": 0.7908,
+   "sd": 0.1676
+  },
+  "auroc_stress_vs_other_departures": {
+   "mean": 0.8624,
+   "sd": 0.1312
+  },
+  "false_alarm_rate": {
+   "mean": 0.1589,
+   "sd": 0.1376
+  },
+  "detect_rate_stress": {
+   "mean": 0.4021,
+   "sd": 0.2931
+  }
+ },
+ "papagei/2": {
+  "auroc_off_baseline": {
+   "mean": 0.5728,
+   "sd": 0.1269
+  },
+  "auroc_stress_vs_baseline": {
+   "mean": 0.6836,
+   "sd": 0.2214
+  },
+  "auroc_stress_vs_other_departures": {
+   "mean": 0.6677,
+   "sd": 0.2804
+  },
+  "false_alarm_rate": {
+   "mean": 0.1511,
+   "sd": 0.0768
+  },
+  "detect_rate_stress": {
+   "mean": 0.3199,
+   "sd": 0.2965
+  }
+ },
+ "papagei/5": {
+  "auroc_off_baseline": {
+   "mean": 0.5653,
+   "sd": 0.1457
+  },
+  "auroc_stress_vs_baseline": {
+   "mean": 0.7834,
+   "sd": 0.1629
+  },
+  "auroc_stress_vs_other_departures": {
+   "mean": 0.8125,
+   "sd": 0.1782
+  },
+  "false_alarm_rate": {
+   "mean": 0.1728,
+   "sd": 0.1535
+  },
+  "detect_rate_stress": {
+   "mean": 0.4002,
+   "sd": 0.2779
+  }
+ },
+ "papagei/full": {
+  "auroc_off_baseline": {
+   "mean": 0.5272,
+   "sd": 0.1777
+  },
+  "auroc_stress_vs_baseline": {
+   "mean": 0.7839,
+   "sd": 0.1655
+  },
+  "auroc_stress_vs_other_departures": {
+   "mean": 0.8814,
+   "sd": 0.138
+  },
+  "false_alarm_rate": {
+   "mean": 0.153,
+   "sd": 0.1438
+  },
+  "detect_rate_stress": {
+   "mean": 0.3825,
+   "sd": 0.2927
+  }
+ }
+}

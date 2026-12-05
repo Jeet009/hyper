@@ -1,0 +1,122 @@
+{
+ "physio/knn": {
+  "auroc_off_baseline": {
+   "mean": 0.9006,
+   "sd": 0.1181
+  },
+  "auroc_stress_vs_baseline": {
+   "mean": 0.9979,
+   "sd": 0.0053
+  },
+  "auroc_stress_vs_other_departures": {
+   "mean": 0.9673,
+   "sd": 0.0525
+  },
+  "false_alarm_rate": {
+   "mean": 0.1867,
+   "sd": 0.1026
+  },
+  "detect_rate_stress": {
+   "mean": 0.9607,
+   "sd": 0.0986
+  },
+  "detect_rate_amusement": {
+   "mean": 0.5948,
+   "sd": 0.3692
+  },
+  "detect_rate_meditation": {
+   "mean": 0.6528,
+   "sd": 0.3308
+  }
+ },
+ "physio/mahalanobis": {
+  "auroc_off_baseline": {
+   "mean": 0.8867,
+   "sd": 0.1042
+  },
+  "auroc_stress_vs_baseline": {
+   "mean": 0.9874,
+   "sd": 0.0355
+  },
+  "auroc_stress_vs_other_departures": {
+   "mean": 0.9517,
+   "sd": 0.0837
+  },
+  "false_alarm_rate": {
+   "mean": 0.1896,
+   "sd": 0.1165
+  },
+  "detect_rate_stress": {
+   "mean": 0.9386,
+   "sd": 0.1621
+  },
+  "detect_rate_amusement": {
+   "mean": 0.5712,
+   "sd": 0.2983
+  },
+  "detect_rate_meditation": {
+   "mean": 0.6062,
+   "sd": 0.3007
+  }
+ },
+ "physio_acc/knn": {
+  "auroc_off_baseline": {
+   "mean": 0.9091,
+   "sd": 0.1208
+  },
+  "auroc_stress_vs_baseline": {
+   "mean": 0.9972,
+   "sd": 0.0083
+  },
+  "auroc_stress_vs_other_departures": {
+   "mean": 0.9794,
+   "sd": 0.0438
+  },
+  "false_alarm_rate": {
+   "mean": 0.2048,
+   "sd": 0.1384
+  },
+  "detect_rate_stress": {
+   "mean": 0.9675,
+   "sd": 0.0862
+  },
+  "detect_rate_amusement": {
+   "mean": 0.6803,
+   "sd": 0.3554
+  },
+  "detect_rate_meditation": {
+   "mean": 0.6788,
+   "sd": 0.3485
+  }
+ },
+ "physio_acc/mahalanobis": {
+  "auroc_off_baseline": {
+   "mean": 0.8895,
+   "sd": 0.1028
+  },
+  "auroc_stress_vs_baseline": {
+   "mean": 0.9902,
+   "sd": 0.0327
+  },
+  "auroc_stress_vs_other_departures": {
+   "mean": 0.9579,
+   "sd": 0.0734
+  },
+  "false_alarm_rate": {
+   "mean": 0.2329,
+   "sd": 0.1315
+  },
+  "detect_rate_stress": {
+   "mean": 0.9386,
+   "sd": 0.1621
+  },
+  "detect_rate_amusement": {
+   "mean": 0.6488,
+   "sd": 0.3109
+  },
+  "detect_rate_meditation": {
+   "mean": 0.6247,
+   "sd": 0.2786
+  }
+ }
+}

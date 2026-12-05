@@ -1,0 +1,104 @@
+{
+ "handcrafted": {
+  "flag_rate_rest": {
+   "mean": 0.4305,
+   "sd": 0.3064,
+   "n": 35
+  },
+  "flag_rate_stress": {
+   "mean": 0.5527,
+   "sd": 0.2875,
+   "n": 35
+  },
+  "auroc_stress_vs_rest": {
+   "mean": 0.6168,
+   "sd": 0.1367,
+   "n": 35
+  }
+ },
+ "hyper_ft": {
+  "flag_rate_rest": {
+   "mean": 0.2515,
+   "sd": 0.252,
+   "n": 35
+  },
+  "flag_rate_stress": {
+   "mean": 0.3995,
+   "sd": 0.3169,
+   "n": 35
+  },
+  "auroc_stress_vs_rest": {
+   "mean": 0.6526,
+   "sd": 0.1284,
+   "n": 35
+  }
+ },
+ "hyper_ssl": {
+  "flag_rate_rest": {
+   "mean": 0.2545,
+   "sd": 0.2523,
+   "n": 35
+  },
+  "flag_rate_stress": {
+   "mean": 0.3828,
+   "sd": 0.286,
+   "n": 35
+  },
+  "auroc_stress_vs_rest": {
+   "mean": 0.6087,
+   "sd": 0.1393,
+   "n": 35
+  }
+ },
+ "mantis": {
+  "flag_rate_rest": {
+   "mean": 0.2499,
+   "sd": 0.2534,
+   "n": 35
+  },
+  "flag_rate_stress": {
+   "mean": 0.4924,
+   "sd": 0.3074,
+   "n": 35
+  },
+  "auroc_stress_vs_rest": {
+   "mean": 0.6997,
+   "sd": 0.1137,
+   "n": 35
+  }
+ },
+ "papagei": {
+  "flag_rate_rest": {
+   "mean": 0.4505,
+   "sd": 0.2718,
+   "n": 35
+  },
+  "flag_rate_stress": {
+   "mean": 0.5274,
+   "sd": 0.2694,
+   "n": 35
+  },
+  "auroc_stress_vs_rest": {
+   "mean": 0.5739,
+   "sd": 0.1526,
+   "n": 35
+  }
+ },
+ "pulseppg": {
+  "flag_rate_rest": {
+   "mean": 0.4537,
+   "sd": 0.2858,
+   "n": 35
+  },
+  "flag_rate_stress": {
+   "mean": 0.5282,
+   "sd": 0.2876,
+   "n": 35
+  },
+  "auroc_stress_vs_rest": {
+   "mean": 0.5797,
+   "sd": 0.124,
+   "n": 35
+  }
+ }
+}

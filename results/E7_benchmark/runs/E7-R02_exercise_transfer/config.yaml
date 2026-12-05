@@ -1,0 +1,9 @@
+run_id: "E7-R02"
+experiment: "E7"
+created_utc: "2026-10-16T10:33:28+00:00"
+window_s: 60
+step_s: 30
+probe: "standardise + logistic regression C=0.1 balanced"
+model_status: {"handcrafted": "ok, dim 17, 0.0 min", "hyper_ssl": "ok, dim 256, 0.1 min", "papagei": "ok, dim 512, 1.9 min", "pulseppg": "failed: HTTPError: HTTP Error 404: NOT FOUND", "mantis": "ok, dim 768, 0.9 min", "hyper_ft": "ok, dim 256, 9.1 min", "moment": "ok, dim 1026, 2.9 min", "normwear": "failed: NotImplementedError: Cannot copy out of meta tensor; no data!"}
+n_windows: {"EXERCISE": 5202, "WESAD": 1349}
+device: "cuda"

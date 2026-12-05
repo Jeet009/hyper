@@ -1,0 +1,66 @@
+{
+ "normwear": {
+  "flag_rate_rest_pre": {
+   "mean": 0.364,
+   "sd": 0.3006,
+   "n": 32
+  },
+  "flag_rate_stress_protocol": {
+   "mean": 0.3157,
+   "sd": 0.2197,
+   "n": 36
+  },
+  "flag_rate_aerobic": {
+   "mean": 0.8194,
+   "sd": 0.1845,
+   "n": 30
+  },
+  "flag_rate_anaerobic": {
+   "mean": 0.8959,
+   "sd": 0.0892,
+   "n": 31
+  },
+  "auroc_stress_vs_rest": {
+   "mean": 0.4852,
+   "sd": 0.1931,
+   "n": 32
+  },
+  "auroc_stress_vs_exercise": {
+   "mean": 0.1397,
+   "sd": 0.1199,
+   "n": 31
+  }
+ },
+ "pulseppg": {
+  "flag_rate_rest_pre": {
+   "mean": 0.2123,
+   "sd": 0.2618,
+   "n": 32
+  },
+  "flag_rate_stress_protocol": {
+   "mean": 0.1619,
+   "sd": 0.1759,
+   "n": 36
+  },
+  "flag_rate_aerobic": {
+   "mean": 0.8369,
+   "sd": 0.1859,
+   "n": 30
+  },
+  "flag_rate_anaerobic": {
+   "mean": 0.9381,
+   "sd": 0.0527,
+   "n": 31
+  },
+  "auroc_stress_vs_rest": {
+   "mean": 0.4544,
+   "sd": 0.2161,
+   "n": 32
+  },
+  "auroc_stress_vs_exercise": {
+   "mean": 0.0904,
+   "sd": 0.1398,
+   "n": 31
+  }
+ }
+}

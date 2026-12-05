@@ -1,0 +1,194 @@
+{
+ "handcrafted": {
+  "flag_rate_rest_pre": {
+   "mean": 0.3725,
+   "sd": 0.3561,
+   "n": 32
+  },
+  "flag_rate_stress_protocol": {
+   "mean": 0.2621,
+   "sd": 0.2429,
+   "n": 36
+  },
+  "flag_rate_aerobic": {
+   "mean": 0.9302,
+   "sd": 0.1133,
+   "n": 30
+  },
+  "flag_rate_anaerobic": {
+   "mean": 0.9809,
+   "sd": 0.0411,
+   "n": 31
+  },
+  "auroc_stress_vs_rest": {
+   "mean": 0.3698,
+   "sd": 0.2062,
+   "n": 32
+  },
+  "auroc_stress_vs_exercise": {
+   "mean": 0.0517,
+   "sd": 0.0612,
+   "n": 31
+  }
+ },
+ "hyper_ft": {
+  "flag_rate_rest_pre": {
+   "mean": 0.0912,
+   "sd": 0.1974,
+   "n": 32
+  },
+  "flag_rate_stress_protocol": {
+   "mean": 0.0931,
+   "sd": 0.1723,
+   "n": 36
+  },
+  "flag_rate_aerobic": {
+   "mean": 0.5851,
+   "sd": 0.2824,
+   "n": 30
+  },
+  "flag_rate_anaerobic": {
+   "mean": 0.697,
+   "sd": 0.3449,
+   "n": 31
+  },
+  "auroc_stress_vs_rest": {
+   "mean": 0.5578,
+   "sd": 0.2615,
+   "n": 32
+  },
+  "auroc_stress_vs_exercise": {
+   "mean": 0.0851,
+   "sd": 0.1038,
+   "n": 31
+  }
+ },
+ "hyper_ssl": {
+  "flag_rate_rest_pre": {
+   "mean": 0.0887,
+   "sd": 0.2137,
+   "n": 32
+  },
+  "flag_rate_stress_protocol": {
+   "mean": 0.1425,
+   "sd": 0.2442,
+   "n": 36
+  },
+  "flag_rate_aerobic": {
+   "mean": 0.7169,
+   "sd": 0.2674,
+   "n": 30
+  },
+  "flag_rate_anaerobic": {
+   "mean": 0.8861,
+   "sd": 0.1931,
+   "n": 31
+  },
+  "auroc_stress_vs_rest": {
+   "mean": 0.6153,
+   "sd": 0.2659,
+   "n": 32
+  },
+  "auroc_stress_vs_exercise": {
+   "mean": 0.0487,
+   "sd": 0.0554,
+   "n": 31
+  }
+ },
+ "mantis": {
+  "flag_rate_rest_pre": {
+   "mean": 0.3541,
+   "sd": 0.3673,
+   "n": 32
+  },
+  "flag_rate_stress_protocol": {
+   "mean": 0.2851,
+   "sd": 0.2574,
+   "n": 36
+  },
+  "flag_rate_aerobic": {
+   "mean": 0.9299,
+   "sd": 0.0923,
+   "n": 30
+  },
+  "flag_rate_anaerobic": {
+   "mean": 0.9312,
+   "sd": 0.1042,
+   "n": 31
+  },
+  "auroc_stress_vs_rest": {
+   "mean": 0.4474,
+   "sd": 0.2002,
+   "n": 32
+  },
+  "auroc_stress_vs_exercise": {
+   "mean": 0.0669,
+   "sd": 0.0759,
+   "n": 31
+  }
+ },
+ "moment": {
+  "flag_rate_rest_pre": {
+   "mean": 0.4044,
+   "sd": 0.4135,
+   "n": 32
+  },
+  "flag_rate_stress_protocol": {
+   "mean": 0.3865,
+   "sd": 0.3003,
+   "n": 36
+  },
+  "flag_rate_aerobic": {
+   "mean": 0.7464,
+   "sd": 0.2194,
+   "n": 30
+  },
+  "flag_rate_anaerobic": {
+   "mean": 0.7553,
+   "sd": 0.2188,
+   "n": 31
+  },
+  "auroc_stress_vs_rest": {
+   "mean": 0.4982,
+   "sd": 0.1949,
+   "n": 32
+  },
+  "auroc_stress_vs_exercise": {
+   "mean": 0.245,
+   "sd": 0.1695,
+   "n": 31
+  }
+ },
+ "papagei": {
+  "flag_rate_rest_pre": {
+   "mean": 0.3196,
+   "sd": 0.3186,
+   "n": 32
+  },
+  "flag_rate_stress_protocol": {
+   "mean": 0.1694,
+   "sd": 0.1954,
+   "n": 36
+  },
+  "flag_rate_aerobic": {
+   "mean": 0.8282,
+   "sd": 0.2063,
+   "n": 30
+  },
+  "flag_rate_anaerobic": {
+   "mean": 0.8907,
+   "sd": 0.0903,
+   "n": 31
+  },
+  "auroc_stress_vs_rest": {
+   "mean": 0.3867,
+   "sd": 0.2121,
+   "n": 32
+  },
+  "auroc_stress_vs_exercise": {
+   "mean": 0.0941,
+   "sd": 0.1462,
+   "n": 31
+  }
+ }
+}

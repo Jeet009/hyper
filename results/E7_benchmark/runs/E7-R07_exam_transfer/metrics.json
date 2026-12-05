@@ -1,0 +1,74 @@
+{
+ "handcrafted": {
+  "flag_rate_exam": {
+   "mean": 0.7829,
+   "sd": 0.1874,
+   "n": 10
+  },
+  "mean_p_stress": {
+   "mean": 0.73,
+   "sd": 0.156,
+   "n": 10
+  }
+ },
+ "hyper_ft": {
+  "flag_rate_exam": {
+   "mean": 0.6698,
+   "sd": 0.1762,
+   "n": 10
+  },
+  "mean_p_stress": {
+   "mean": 0.6647,
+   "sd": 0.1722,
+   "n": 10
+  }
+ },
+ "hyper_ssl": {
+  "flag_rate_exam": {
+   "mean": 0.5956,
+   "sd": 0.172,
+   "n": 10
+  },
+  "mean_p_stress": {
+   "mean": 0.5882,
+   "sd": 0.1559,
+   "n": 10
+  }
+ },
+ "mantis": {
+  "flag_rate_exam": {
+   "mean": 0.4539,
+   "sd": 0.1909,
+   "n": 10
+  },
+  "mean_p_stress": {
+   "mean": 0.4609,
+   "sd": 0.1718,
+   "n": 10
+  }
+ },
+ "papagei": {
+  "flag_rate_exam": {
+   "mean": 0.7093,
+   "sd": 0.1134,
+   "n": 10
+  },
+  "mean_p_stress": {
+   "mean": 0.6884,
+   "sd": 0.1087,
+   "n": 10
+  }
+ },
+ "pulseppg": {
+  "flag_rate_exam": {
+   "mean": 0.7105,
+   "sd": 0.1313,
+   "n": 10
+  },
+  "mean_p_stress": {
+   "mean": 0.6973,
+   "sd": 0.1174,
+   "n": 10
+  }
+ }
+}
